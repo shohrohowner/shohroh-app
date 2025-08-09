@@ -51,5 +51,4 @@ To run the application, you need to start both the frontend and the backend serv
 
 ## Admin Access
 
--   **Username:** `saycoko`
--   **Password:** `R6r25ey38t_` 
+-
